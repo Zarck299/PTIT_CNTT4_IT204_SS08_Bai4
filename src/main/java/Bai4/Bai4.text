@@ -1,0 +1,7 @@
+Phân tích lỗi:
+Cross-field Validation
+Validation mặc định chỉ check từng field riêng lẻ
+Không so sánh được password và confirmPassword
+Dùng equals() trực tiếp → có thể gây NullPointerException
+
+ => Kết luận: Cần Class-level Validator + so sánh null-safe
